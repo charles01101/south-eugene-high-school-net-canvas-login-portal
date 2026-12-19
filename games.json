@@ -100,7 +100,7 @@
     "licenseSource": "https://github.com/bubbls/UGS-Assets"
   },
   {
-    "title": "10 Morebullets",
+    "title": "10 More Bullets",
     "type": "local",
     "source": "cl10morebullets",
     "category": "Shoot 'em up",
@@ -165,7 +165,7 @@
     "license": "Unverified upstream license"
   },
   {
-    "title": "1 V 1 Tennis",
+    "title": "1v1 Tennis",
     "type": "local",
     "source": "cl1v1tennis",
     "category": "Sport",
@@ -469,7 +469,7 @@
     "license": "Unverified upstream license"
   },
   {
-    "title": "Absolutemadness",
+    "title": "Absolute Madness",
     "type": "local",
     "source": "clabsolutemadness",
     "category": "Arcade",
@@ -523,7 +523,7 @@
     "license": "Unverified upstream license"
   },
   {
-    "title": "Achievmentunlocked",
+    "title": "Achievement Unlocked",
     "type": "local",
     "source": "clachievmentunlocked",
     "category": "Arcade",

@@ -114,15 +114,7 @@ const tones = [
       const [toneA, toneB] = tones[index % tones.length];
       art.style.setProperty("--tone-a", toneA);
       art.style.setProperty("--tone-b", toneB);
-      if (game.thumb) {
-        const image = document.createElement("img");
-        image.src = game.thumb;
-        image.alt = "";
-        image.loading = "lazy";
-        art.append(image);
-      } else {
-        art.textContent = game.title.trim().charAt(0).toUpperCase();
-      }
+      art.append(PlaygroundStorage.createCoverImage(game, "recommend-cover"));
       const details = document.createElement("span");
       const title = document.createElement("span");
       title.className = "recommend-title";

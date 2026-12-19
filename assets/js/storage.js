@@ -25,6 +25,15 @@
     ["#00bfa9", "#176d78"], ["#7459df", "#314b9b"], ["#df754e", "#703e6a"],
     ["#347fbd", "#29477d"], ["#c55483", "#553d79"], ["#568b52", "#28677a"]
   ];
+  const gameCovers = {
+    "10-minutes-till-dawn": "https://raw.githubusercontent.com/bubbls/UGS-Assets/9cf433220236bb0471ab3a68ec8fe3e0a2799e36/10minutestilldawn/icon.png",
+    "cl-adark-room": "https://raw.githubusercontent.com/doublespeakgames/adarkroom/e1c67e5f6fd3b06314c2e12e75994c56cfe63e2d/img/adr.png",
+    "cl20smallmazes": "https://raw.githubusercontent.com/Stinkalistic/UGS/bc13cc7651ca3e238d734ba1e37964c3b8607071/MISC/20smallmazes/index.icon.png",
+    "2048": "https://gabrielecirulli.github.io/2048/meta/og_image.png",
+    "cl3dasheditor": "https://cdn.jsdelivr.net/gh/shayderrr/portsv2@main/3dasheditor/logo.png",
+    "cladatewithdeath": "https://cdn.jsdelivr.net/gh/shayderrr/newports@77c469d583759817a3cdf97330fd1545f0a46f24/ADatewithDeath-2.4-web/web-presplash.jpg"
+  };
+  const generatedCovers = new Map();
 
   function read(key, fallback) {
     try {
@@ -73,10 +82,53 @@
     return icon;
   }
 
+  function getGeneratedCoverUrl(game) {
+    const key = gameKey(game);
+    if (generatedCovers.has(key)) return generatedCovers.get(key);
+    const index = [...key].reduce((sum, character) => sum + character.charCodeAt(0), 0) % palette.length;
+    const [start, end] = palette[index];
+    const escapeXml = value => String(value).replace(/[&<>"']/g, character => ({
+      "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&apos;"
+    })[character]);
+    const title = escapeXml(String(game.title || "Game").slice(0, 27));
+    const category = escapeXml(String(game.category || "Game").slice(0, 22));
+    const initials = escapeXml(iconText(game.title));
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="${start}"/><stop offset="1" stop-color="${end}"/></linearGradient></defs><rect width="480" height="320" fill="url(#g)"/><circle cx="360" cy="94" r="118" fill="#fff" opacity=".09"/><circle cx="360" cy="94" r="78" fill="none" stroke="#fff" stroke-width="2" opacity=".2"/><path d="M0 250 170 100l115 110 75-62 120 98v74H0Z" fill="#07111d" opacity=".32"/><text x="34" y="188" fill="#fff" font-family="system-ui,sans-serif" font-size="96" font-weight="800" opacity=".88">${initials}</text><text x="36" y="260" fill="#fff" font-family="system-ui,sans-serif" font-size="22" font-weight="700">${title}</text><text x="38" y="290" fill="#fff" font-family="system-ui,sans-serif" font-size="12" letter-spacing="2" opacity=".75">${category}</text></svg>`;
+    const url = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+    generatedCovers.set(key, url);
+    return url;
+  }
+
+  function getCoverUrl(game) {
+    const cover = Object.hasOwn(gameCovers, game.source) ? gameCovers[game.source] : null;
+    return cover || (game.thumb && !game.thumb.endsWith("/game-cover.svg") ? game.thumb : getGeneratedCoverUrl(game));
+  }
+
+  function createCoverImage(game, className = "game-thumb") {
+    const image = document.createElement("img");
+    const fallback = getGeneratedCoverUrl(game);
+    image.className = className;
+    image.alt = "";
+    image.loading = "lazy";
+    image.decoding = "async";
+    image.src = getCoverUrl(game);
+    image.onerror = () => {
+      if (image.dataset.fallbackApplied) {
+        image.hidden = true;
+        return;
+      }
+      image.dataset.fallbackApplied = "true";
+      image.src = fallback;
+    };
+    return image;
+  }
+
   window.PlaygroundStorage = Object.freeze({
     gameKey,
     iconText,
     createIcon,
+    getCoverUrl,
+    createCoverImage,
     getFavorites: () => readList(keys.favorites),
     isFavorite: game => readList(keys.favorites).includes(gameKey(game)),
     toggleFavorite(game) {

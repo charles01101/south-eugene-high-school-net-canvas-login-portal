@@ -55,6 +55,7 @@
     .favorite{position:absolute;z-index:3;top:9px;right:9px;width:32px;height:32px;border:1px solid #ffffff40;border-radius:9px;background:#070a10a6;color:#fff;font-size:17px}
     .favorite.active{color:var(--accent)}
     .icon{display:grid;width:35px;height:35px;flex:0 0 auto;place-items:center;border:1px solid #ffffff25;border-radius:11px;background:linear-gradient(135deg,var(--tone-a),var(--tone-b));color:#fff;font-size:11px;font-weight:950}
+    .result-thumb{width:35px;height:35px;flex:0 0 auto;object-fit:cover;border:1px solid #ffffff25;border-radius:11px}
     .results{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
     .result{display:flex;min-width:0;align-items:center;gap:10px;padding:10px;border:1px solid var(--line);border-radius:13px;background:var(--card)}
     .result-link{display:flex;min-width:0;flex:1;align-items:center;gap:10px;text-decoration:none}
@@ -205,6 +206,7 @@
     </main>
   </div>
   <div class="idle-overlay" id="idleOverlay" hidden role="dialog" aria-modal="true" aria-labelledby="idleTitle"><div class="idle-card"><h2 id="idleTitle">Still there?</h2><p>Your game is waiting. Some embedded games may continue running until paused in their own controls.</p><button class="button primary" id="resumeGame">I'm still playing</button></div></div>
+  <script src="assets/js/storage.js?v=6"></script>
   <script>
     (() => {
       "use strict";
@@ -228,7 +230,69 @@
       function view(name){if(activeView==="play"&&name!=="play"){stopFps();clearTimeout(idleTimer);$("#idleOverlay").hidden=true;document.body.classList.remove("theater");if(gameFrame)gameFrame.src="about:blank";gameFrame=null;document.title="Playground — Free Online Games"}activeView=name;$$(".view").forEach(el=>el.classList.toggle("active",el.id===`view-${name}`));$$("[data-nav]").forEach(a=>a.setAttribute("aria-current",a.dataset.nav===name?"page":"false"));$("#categories").hidden=name!=="games";if(name!=="play"&&name!=="error")history.replaceState(null,"",`#${name}`);if(name==="favorites")renderFavorites();if(name==="settings")renderSettings()}
       function getRoute(){const raw=location.hash.slice(1)||"games";if(raw.startsWith("play")){const id=new URLSearchParams(raw.split("?")[1]||"").get("id");return {name:"play",id:Number(id)}}return {name:["games","search","favorites","settings","error"].includes(raw)?raw:"games"}}
       function goPlay(index){if(!Number.isInteger(index)||!games[index])return;location.hash=`play?id=${index}`}
-      function renderCards(container,items,grid=false){container.replaceChildren();if(!items.length){const empty=document.createElement("p");empty.className="state";empty.textContent="No matching games yet. Adjust the search or save a game with its star.";container.append(empty);return}items.forEach(({game,index})=>{const [a,b]=colors[index%colors.length];const card=document.createElement(grid?"article":"article");card.className=grid?`game-card ${["normal","wide","featured"].includes(game.size)?game.size:"normal"}`:"result";card.style.setProperty("--tone-a",a);card.style.setProperty("--tone-b",b);const link=document.createElement("a");link.href=`#play?id=${index}`;link.className=grid?"game-link":"result-link";link.addEventListener("click",()=>recordRecent(game));if(grid){const art=document.createElement("div");art.className="game-art";if(game.thumb){const img=document.createElement("img");img.className="game-thumb";img.src=game.thumb;img.alt="";img.loading="lazy";img.onerror=()=>{img.hidden=true};art.append(img)}const stamp=document.createElement("span");stamp.className="stamp";stamp.textContent=initials(game.title);const title=document.createElement("h2");title.className="game-title";title.textContent=game.title;const sub=document.createElement("span");sub.className="game-category";sub.textContent=game.category;title.append(sub);const badge=document.createElement("span");badge.className="badge";badge.textContent=game.type;link.append(art,stamp,title,badge)}else{link.append(icon(game,index));const copy=document.createElement("span");copy.className="result-copy";const title=document.createElement("span");title.className="result-title";title.textContent=game.title;const meta=document.createElement("span");meta.className="meta";meta.textContent=`${game.category} · ${game.type}`;copy.append(title,meta);link.append(copy)}const star=document.createElement("button");star.className=`favorite${favorites().includes(key(game))?" active":""}`;star.type="button";star.title=favorites().includes(key(game))?"Remove favorite":"Save favorite";star.setAttribute("aria-label",`${star.title}: ${game.title}`);star.textContent=favorites().includes(key(game))?"★":"☆";star.addEventListener("click",()=>setFavorite(game));card.append(link,star);container.append(card)})}
+      function renderCards(container, items, grid = false) {
+        container.replaceChildren();
+        if (!items.length) {
+          const empty = document.createElement("p");
+          empty.className = "state";
+          empty.textContent = "No matching games yet. Adjust the search or save a game with its star.";
+          container.append(empty);
+          return;
+        }
+        items.forEach(({ game, index }) => {
+          const [toneA, toneB] = colors[index % colors.length];
+          const card = document.createElement("article");
+          card.className = grid
+            ? `game-card ${["normal", "wide", "featured"].includes(game.size) ? game.size : "normal"}`
+            : "result";
+          card.style.setProperty("--tone-a", toneA);
+          card.style.setProperty("--tone-b", toneB);
+          const link = document.createElement("a");
+          link.href = `#play?id=${index}`;
+          link.className = grid ? "game-link" : "result-link";
+          link.addEventListener("click", () => recordRecent(game));
+          if (grid) {
+            const art = document.createElement("div");
+            art.className = "game-art";
+            art.append(PlaygroundStorage.createCoverImage(game));
+            const stamp = document.createElement("span");
+            stamp.className = "stamp";
+            stamp.textContent = initials(game.title);
+            const title = document.createElement("h2");
+            title.className = "game-title";
+            title.textContent = game.title;
+            const sub = document.createElement("span");
+            sub.className = "game-category";
+            sub.textContent = game.category;
+            title.append(sub);
+            const badge = document.createElement("span");
+            badge.className = "badge";
+            badge.textContent = game.type;
+            link.append(art, stamp, title, badge);
+          } else {
+            link.append(PlaygroundStorage.createCoverImage(game, "result-thumb"));
+            const copy = document.createElement("span");
+            copy.className = "result-copy";
+            const title = document.createElement("span");
+            title.className = "result-title";
+            title.textContent = game.title;
+            const meta = document.createElement("span");
+            meta.className = "meta";
+            meta.textContent = `${game.category} · ${game.type}`;
+            copy.append(title, meta);
+            link.append(copy);
+          }
+          const star = document.createElement("button");
+          star.className = `favorite${favorites().includes(key(game)) ? " active" : ""}`;
+          star.type = "button";
+          star.title = favorites().includes(key(game)) ? "Remove favorite" : "Save favorite";
+          star.setAttribute("aria-label", `${star.title}: ${game.title}`);
+          star.textContent = favorites().includes(key(game)) ? "★" : "☆";
+          star.addEventListener("click", () => setFavorite(game));
+          card.append(link, star);
+          container.append(card);
+        });
+      }
       function filtered(query="",filter=category){const q=query.trim().toLowerCase(),saved=new Set(favorites()),recent=read(KEYS.recent,[]);return games.map((game,index)=>({game,index})).filter(({game})=>(filter==="All"||filter==="Favorites"&&saved.has(key(game))||filter==="Recently played"&&recent.includes(key(game))||game.category===filter)&&`${game.title} ${game.category} ${game.type}`.toLowerCase().includes(q))}
       function render(){const q=$("#quickSearch").value;renderCards($("#gameGrid"),filtered(q,category),true);$("#gameCount").textContent=`${games.length} games`;renderRecent();renderDaily()}
       function renderRecent(){const nav=$("#continuePlaying"),recent=read(KEYS.recent,[]),map=new Map(games.map((game,index)=>[key(game),{game,index}]));nav.replaceChildren();if(!settings().historyEnabled)return;const items=recent.map(id=>map.get(id)).filter(Boolean).slice(0,5);if(!items.length)return;const label=document.createElement("span");label.className="continue-label";label.textContent="Continue playing";nav.append(label);items.forEach(({game,index})=>{const a=document.createElement("a");a.href=`#play?id=${index}`;a.append(icon(game,index),document.createTextNode(game.title));nav.append(a)})}

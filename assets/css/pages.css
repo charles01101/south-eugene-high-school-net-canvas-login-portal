@@ -122,6 +122,7 @@ button { color: inherit; }
   font-weight: 950;
   letter-spacing: -.5px;
 }
+img.game-icon { object-fit: cover; }
 .library-title { margin: 0; overflow: hidden; font-size: 13px; font-weight: 850; text-overflow: ellipsis; white-space: nowrap; }
 .library-meta { display: flex; align-items: center; gap: 7px; margin-top: 5px; color: var(--page-muted); font-size: 10px; }
 .type-chip { padding: 2px 6px; border: 1px solid #2b3544; border-radius: 999px; background: #10151e; color: #bec7d4; font-size: 9px; font-weight: 800; text-transform: uppercase; }

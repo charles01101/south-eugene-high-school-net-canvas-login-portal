@@ -22,7 +22,7 @@
       link.className = "library-link";
       link.href = `play.html?id=${index}`;
       link.addEventListener("click", () => PlaygroundStorage.recordRecent(game));
-      link.append(PlaygroundStorage.createIcon(game));
+      link.append(PlaygroundStorage.createCoverImage(game, "game-icon"));
       const details = document.createElement("span");
       const title = document.createElement("span");
       title.className = "library-title";

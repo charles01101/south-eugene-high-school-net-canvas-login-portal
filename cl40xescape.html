@@ -58,14 +58,14 @@
     window.addEventListener("DOMContentLoaded", () => {
       resizeGame();
 
-      const ruffle = window.RufflePlayer?.newest() || window.RufflePlayer?.createPlayer();
+      const ruffle = window.RufflePlayer?.newest();
       if (ruffle && container) {
         const player = ruffle.createPlayer();
         player.style.width = "100%";
         player.style.height = "100%";
         player.style.background = "black";
         container.appendChild(player);
-        player.load("https://cdn.jsdelivr.net/gh/bubbls/UGS-file-encryption@0594032cc69c4906965b27eb294aabb5abffc6ea/40xescape.swf");
+        player.load("https://cdn.jsdelivr.net/gh/bubbls/UGS-file-encryption@0594032cc69c4906965b27eb294aabb5abffc6ea/40xescape.swf").catch(error => { console.error("Ruffle failed to load the game file.", error); container.textContent = "The game file could not be loaded. Check your connection and reload."; });
       } else {
         container.textContent = "Ruffle failed to load.";
       }
@@ -133,14 +133,14 @@
     window.addEventListener("DOMContentLoaded", () => {
       resizeGame();
 
-      const ruffle = window.RufflePlayer?.newest() || window.RufflePlayer?.createPlayer();
+      const ruffle = window.RufflePlayer?.newest();
       if (ruffle && container) {
         const player = ruffle.createPlayer();
         player.style.width = "100%";
         player.style.height = "100%";
         player.style.background = "black";
         container.appendChild(player);
-        player.load("https://cdn.jsdelivr.net/gh/bubbls/UGS-file-encryption@0594032cc69c4906965b27eb294aabb5abffc6ea/40xescape.swf");
+        player.load("https://cdn.jsdelivr.net/gh/bubbls/UGS-file-encryption@0594032cc69c4906965b27eb294aabb5abffc6ea/40xescape.swf").catch(error => { console.error("Ruffle failed to load the game file.", error); container.textContent = "The game file could not be loaded. Check your connection and reload."; });
       } else {
         container.textContent = "Ruffle failed to load.";
       }

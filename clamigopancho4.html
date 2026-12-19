@@ -112,14 +112,14 @@
     window.addEventListener("resize", resizeGame);
     window.addEventListener("DOMContentLoaded", () => {
       resizeGame();
-      const ruffle = window.RufflePlayer?.newest() || window.RufflePlayer?.createPlayer();
+      const ruffle = window.RufflePlayer?.newest();
       if (ruffle && container) {
         const player = ruffle.createPlayer();
         player.style.width = "100%";
         player.style.height = "100%";
         player.style.background = "black";
         container.appendChild(player);
-        player.load("$1");
+        player.load("https://cdn.jsdelivr.net/gh/bubbls/UGS-file-encryption@4d10be24618d078dd9ea749a8e605f6474addc52/amigo-pancho-4.swf").catch(error => { console.error("Ruffle failed to load the game file.", error); container.textContent = "The game file could not be loaded. Check your connection and reload."; });
       } else {
         container.textContent = "Ruffle failed to load."; 
       }

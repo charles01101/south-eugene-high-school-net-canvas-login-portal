@@ -17,6 +17,7 @@ On Windows, run `run-site.bat`. Then open `http://localhost:8000`. Opening `inde
 ## Main features
 
 - Search, genre filters, random pick, daily pick, recent games, and saved favorites.
+- Game cards use upstream artwork when available and unique generated covers when it is missing or unavailable.
 - Player routes such as `index.html#play?id=0`, with reload, fullscreen, theater, mute, volume, share, and best-effort screenshot controls.
 - Local preferences, license listings, profile name, and JSON save export/import.
 - Loading and network recovery views, a 404 mini-game, player diagnostics, and crash recovery.
@@ -27,5 +28,6 @@ Favorites, preferences, and recent games are stored in this browser. The portal 
 ## Game and browser limitations
 
 The catalog contains 100 local entry points and 9 external embeds. Some entries load game assets from their publishers' servers; a game may be unavailable if its host is offline, blocks embedding, or cannot be reached. The player can offer a listed local alternative and open the publisher's page.
+Ruffle-backed games load their SWF by its explicit file URL and display a connection error if the runtime or game file cannot be reached.
 
 Browsers isolate cross-origin iframes. Therefore portal audio controls, automatic pause, screenshots, and diagnostics can only control or inspect compatible same-origin media/canvases. Many game-specific options (key remapping, difficulty, subtitles, graphics, and saves) are stored as preferences but only take effect in games that provide a compatible interface. No third-party game save data is exported.
