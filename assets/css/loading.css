@@ -1,0 +1,5 @@
+/* Startup and loading-screen styles */
+.boot-card{width:min(460px,calc(100% - 32px));margin:15vh auto;padding:32px;border:1px solid var(--page-line);border-radius:20px;background:var(--page-surface);text-align:center}
+    .boot-card h1{font-size:26px}.boot-card p{color:var(--page-muted)}.boot-card .loading-spinner{margin:22px auto}
+    .boot-card button{min-height:42px;padding:0 16px;border:0;border-radius:10px;background:var(--page-accent);color:#051411;font-weight:850;cursor:pointer}
+    #retryBoot[hidden]{display:none}

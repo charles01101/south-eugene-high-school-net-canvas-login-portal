@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0e14">
+  <title>Favorites — Playground</title>
+  <link rel="icon" href="assets/icons/site.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/network.css">
+</head>
+<body>
+  <div class="site-wrap">
+    <header class="site-header">
+      <a class="site-brand" href="index.html">
+        <span class="site-brand-mark"><svg viewBox="0 0 24 24"><path d="M7 4.8v14.4L19 12 7 4.8Z"/></svg></span>
+        <span>Playground</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Games</a>
+        <a href="search.html">Search</a>
+        <a href="favorites.html" aria-current="page">Favorites</a>
+        <a href="settings.html">Settings</a>
+      </nav>
+    </header>
+    <main class="site-main">
+      <header class="page-heading">
+        <div class="page-eyebrow">Your saved games</div>
+        <h1>Favorites.</h1>
+        <p>Games you have starred are saved on this browser, no account required.</p>
+      </header>
+      <p class="result-meta" id="favoritesCount" aria-live="polite">Loading favorites…</p>
+      <div class="result-grid" id="favoritesList" aria-live="polite"></div>
+    </main>
+  </div>
+  <script src="assets/js/storage.js?v=5"></script>
+  <script src="assets/js/diagnostics.js?v=1"></script>
+  <script src="assets/js/network-ui.js?v=2"></script>
+  <script src="assets/js/preferences.js?v=4"></script>
+  <script src="assets/js/portal-hooks.js?v=2"></script>
+  <script src="assets/js/favorites.js?v=2"></script>
+</body>
+</html>

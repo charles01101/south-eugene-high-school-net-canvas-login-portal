@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0e14">
+  <title>Search Games — Playground</title>
+  <link rel="icon" href="assets/icons/site.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/network.css">
+</head>
+<body>
+  <div class="site-wrap">
+    <header class="site-header">
+      <a class="site-brand" href="index.html">
+        <span class="site-brand-mark"><svg viewBox="0 0 24 24"><path d="M7 4.8v14.4L19 12 7 4.8Z"/></svg></span>
+        <span>Playground</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Games</a>
+        <a href="search.html" aria-current="page">Search</a>
+        <a href="favorites.html">Favorites</a>
+        <a href="settings.html">Settings</a>
+      </nav>
+    </header>
+    <main class="site-main">
+      <header class="page-heading">
+        <div class="page-eyebrow">Search the library</div>
+        <h1>Find your next game.</h1>
+        <p>Search by title, genre, or where the game is hosted. Save favorites to this browser.</p>
+      </header>
+      <section>
+        <div class="search-tools">
+          <label class="page-search">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+            <input id="searchInput" type="search" placeholder="Search games..." autocomplete="off" aria-label="Search games">
+          </label>
+          <select class="page-select" id="categorySelect" aria-label="Filter by category">
+            <option value="All">All categories</option>
+            <option value="Favorites">Favorites</option>
+            <option value="Recently played">Recently played</option>
+          </select>
+          <label class="action-button"><input id="favoriteOnly" type="checkbox"> Saved only</label>
+        </div>
+        <p class="result-meta" id="searchCount" aria-live="polite">Loading games…</p>
+        <div class="result-grid" id="searchResults" aria-live="polite"></div>
+      </section>
+    </main>
+  </div>
+  <script src="assets/js/storage.js?v=5"></script>
+  <script src="assets/js/diagnostics.js?v=1"></script>
+  <script src="assets/js/network-ui.js?v=2"></script>
+  <script src="assets/js/preferences.js?v=4"></script>
+  <script src="assets/js/portal-hooks.js?v=2"></script>
+  <script src="assets/js/search.js?v=5"></script>
+</body>
+</html>

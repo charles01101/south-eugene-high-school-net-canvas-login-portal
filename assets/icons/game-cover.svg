@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <radialGradient id="glow" cx="70%" cy="28%" r="80%">
+      <stop offset="0" stop-color="#fff" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#fff" fill-opacity=".26"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#glow)"/>
+  <rect width="800" height="600" fill="url(#dots)" opacity=".55"/>
+  <path d="M-70 520 230 280l170 130 210-240 250 210v260H-70Z" fill="#081019" fill-opacity=".2"/>
+  <circle cx="650" cy="95" r="145" fill="none" stroke="#fff" stroke-opacity=".15" stroke-width="2"/>
+  <circle cx="650" cy="95" r="105" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="2"/>
+</svg>

@@ -1,0 +1,1054 @@
+[
+  {
+    "title": "Bank Robbery",
+    "type": "local",
+    "source": "bank-robbery",
+    "category": "Action",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "repository": "https://github.com/genizy/cg-rip",
+    "license": "Unverified upstream license",
+    "licenseSource": "https://github.com/genizy/cg-rip"
+  },
+  {
+    "title": "Altsingle",
+    "type": "local",
+    "source": "altsingle",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Cheese Rolling",
+    "type": "local",
+    "source": "cheeserolling",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "repository": "https://github.com/SomeRandomFella/portsandrips",
+    "license": "Unverified upstream license",
+    "licenseSource": "https://github.com/SomeRandomFella/portsandrips"
+  },
+  {
+    "title": "3",
+    "type": "local",
+    "source": "cl-3",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "repository": "https://github.com/web-ports/baldi-mods",
+    "license": "Unverified upstream license",
+    "licenseSource": "https://github.com/web-ports/baldi-mods"
+  },
+  {
+    "title": "B",
+    "type": "local",
+    "source": "cl-b",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "repository": "https://github.com/web-ports/baldi-mods",
+    "license": "Unverified upstream license",
+    "licenseSource": "https://github.com/web-ports/baldi-mods"
+  },
+  {
+    "title": "1",
+    "type": "local",
+    "source": "cl1",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "100 Rooms of Enemies",
+    "type": "local",
+    "source": "100-rooms",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "100 In 1 Nes",
+    "type": "local",
+    "source": "cl100in1nes",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "10 Bullets",
+    "type": "local",
+    "source": "cl10bullets",
+    "category": "Shoot 'em up",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "10 Minutes Till Dawn",
+    "type": "local",
+    "source": "10-minutes-till-dawn",
+    "category": "Roguelikes",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "wide",
+    "repository": "https://github.com/bubbls/UGS-Assets",
+    "license": "Unverified upstream license",
+    "licenseSource": "https://github.com/bubbls/UGS-Assets"
+  },
+  {
+    "title": "10 Morebullets",
+    "type": "local",
+    "source": "cl10morebullets",
+    "category": "Shoot 'em up",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "10 Yardfight",
+    "type": "local",
+    "source": "cl10yardfight",
+    "category": "Action",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "12 Minibattles",
+    "type": "local",
+    "source": "cl12minibattles",
+    "category": "Action",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "13 Bones",
+    "type": "local",
+    "source": "cl13bones",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "repository": "https://github.com/shayderrr/portsv3",
+    "license": "Unverified upstream license",
+    "licenseSource": "https://github.com/shayderrr/portsv3"
+  },
+  {
+    "title": "1942",
+    "type": "local",
+    "source": "1942",
+    "category": "Shoot 'em up",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "1v1 Soccer",
+    "type": "local",
+    "source": "1v1-soccer",
+    "category": "Sport",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "1 V 1 Lol",
+    "type": "local",
+    "source": "cl1v1lol",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "1 V 1 Tennis",
+    "type": "local",
+    "source": "cl1v1tennis",
+    "category": "Sport",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "2048",
+    "type": "local",
+    "source": "2048",
+    "category": "Puzzle",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "featured",
+    "repository": "https://github.com/ovolve/2048-AI",
+    "license": "MIT",
+    "licenseSource": "https://github.com/ovolve/2048-AI/blob/master/LICENSE"
+  },
+  {
+    "title": "2048 Cupcakes",
+    "type": "local",
+    "source": "2048-cupcakes",
+    "category": "Puzzle",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "20 Smallmazes",
+    "type": "local",
+    "source": "cl20smallmazes",
+    "category": "Puzzle",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "repository": "https://github.com/Stinkalistic/UGS",
+    "license": "Unverified upstream license",
+    "licenseSource": "https://github.com/Stinkalistic/UGS"
+  },
+  {
+    "title": "234 Playergame",
+    "type": "local",
+    "source": "cl234playergame",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "repository": "https://github.com/bubbls/UGS-Assets",
+    "license": "Unverified upstream license",
+    "licenseSource": "https://github.com/bubbls/UGS-Assets"
+  },
+  {
+    "title": "2 Dshooting",
+    "type": "local",
+    "source": "cl2-dshooting",
+    "category": "Shoot 'em up",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "2 Doom",
+    "type": "local",
+    "source": "cl2doom",
+    "category": "First-Person",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "repository": "https://github.com/bubbls/UGS-Assets",
+    "license": "Unverified upstream license",
+    "licenseSource": "https://github.com/bubbls/UGS-Assets"
+  },
+  {
+    "title": "3 Dash",
+    "type": "local",
+    "source": "cl3dash",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "3 Dasheditor",
+    "type": "local",
+    "source": "cl3dasheditor",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "3 Dpinballspacecadet",
+    "type": "local",
+    "source": "cl3dpinballspacecadet",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "repository": "https://github.com/eazy-man/shHH",
+    "license": "Unverified upstream license",
+    "licenseSource": "https://github.com/eazy-man/shHH"
+  },
+  {
+    "title": "3 Pandasbrazil",
+    "type": "local",
+    "source": "cl3pandasbrazil",
+    "category": "Platformers",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "3 Pandasfantasy",
+    "type": "local",
+    "source": "cl3pandasfantasy",
+    "category": "Platformers",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "3 Pandasjapan",
+    "type": "local",
+    "source": "cl3pandasjapan",
+    "category": "Platformers",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "3 Pandasnight",
+    "type": "local",
+    "source": "cl3pandasnight",
+    "category": "Platformers",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "3 Slices 2",
+    "type": "local",
+    "source": "cl3slices2",
+    "category": "Puzzle",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "40 Xescape",
+    "type": "local",
+    "source": "cl40xescape",
+    "category": "Puzzle",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "4 Thandgoal",
+    "type": "local",
+    "source": "cl4thandgoal",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "500 Calibercontractz",
+    "type": "local",
+    "source": "cl500calibercontractz",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "repository": "https://github.com/Stinkalistic/UGS",
+    "license": "Unverified upstream license",
+    "licenseSource": "https://github.com/Stinkalistic/UGS"
+  },
+  {
+    "title": "60 Secondsburgerrun",
+    "type": "local",
+    "source": "cl60secondsburgerrun",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "60 Secondssantarun",
+    "type": "local",
+    "source": "cl60secondssantarun",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "64 In 1 Nes",
+    "type": "local",
+    "source": "cl64in1nes",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "8 Ball Classic",
+    "type": "local",
+    "source": "8-ball-classic",
+    "category": "Sport",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "wide",
+    "repository": "https://github.com/bubbls/youtube-playables",
+    "license": "Unverified upstream license",
+    "licenseSource": "https://github.com/bubbls/youtube-playables"
+  },
+  {
+    "title": "8 Ballpool",
+    "type": "local",
+    "source": "cl8ballpool",
+    "category": "Sport",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "9007199254740992",
+    "type": "local",
+    "source": "cl9007199254740992",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "99 Balls",
+    "type": "local",
+    "source": "99-balls",
+    "category": "Puzzle",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "99 Nightsitf",
+    "type": "local",
+    "source": "cl99nightsitf",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "A Walk In The Forest (v 1.0)",
+    "type": "local",
+    "source": "cl-a-walk-in-the-forest-v1-0",
+    "category": "Adventure",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "ADark Room",
+    "type": "local",
+    "source": "cl-adark-room",
+    "category": "Role-Playing",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Acko S Mach Bike Challenge (v 1.0)",
+    "type": "local",
+    "source": "cl-acko-s-mach-bike-challenge-v1-0",
+    "category": "Racing",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Adventure Capitalist (Classic)",
+    "type": "local",
+    "source": "cl-adventure-capatalist",
+    "category": "Business and Tycoon",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "repository": "https://github.com/selenite-cc/selenite-old",
+    "license": "Unverified upstream license",
+    "licenseSource": "https://github.com/selenite-cc/selenite-old"
+  },
+  {
+    "title": "Altered Beast",
+    "type": "local",
+    "source": "cl-altered-beast",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Abandoned 3",
+    "type": "local",
+    "source": "clabandoned3",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Absolutemadness",
+    "type": "local",
+    "source": "clabsolutemadness",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Aceattorneymilesedgeworth",
+    "type": "local",
+    "source": "claceattorneymilesedgeworth",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Acecombat 2",
+    "type": "local",
+    "source": "clacecombat2",
+    "category": "Action",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Acecombat 3",
+    "type": "local",
+    "source": "clacecombat3",
+    "category": "Action",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Acegangstertaxi",
+    "type": "local",
+    "source": "clacegangstertaxi",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Achievementunlocked",
+    "type": "local",
+    "source": "clachievementunlocked",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Achievmentunlocked",
+    "type": "local",
+    "source": "clachievmentunlocked",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Achievmentunlocked 2",
+    "type": "local",
+    "source": "clachievmentunlocked2",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Achievmentunlocked 3",
+    "type": "local",
+    "source": "clachievmentunlocked3",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Achillies",
+    "type": "local",
+    "source": "clachillies",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Achillies 2",
+    "type": "local",
+    "source": "clachillies2",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Adatewithdeath",
+    "type": "local",
+    "source": "cladatewithdeath",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Adayintheoffice",
+    "type": "local",
+    "source": "cladayintheoffice",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "repository": "https://github.com/bubbls/UGS-Assets",
+    "license": "Unverified upstream license",
+    "licenseSource": "https://github.com/bubbls/UGS-Assets"
+  },
+  {
+    "title": "Adventure Capitalist",
+    "type": "local",
+    "source": "cladventurecapitalist",
+    "category": "Business and Tycoon",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "repository": "https://github.com/bubbls/UGS-Assets",
+    "license": "Unverified upstream license",
+    "licenseSource": "https://github.com/bubbls/UGS-Assets"
+  },
+  {
+    "title": "Aflac",
+    "type": "local",
+    "source": "claflac",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "repository": "https://github.com/shayderrr/funkinmods",
+    "license": "Unverified upstream license",
+    "licenseSource": "https://github.com/shayderrr/funkinmods"
+  },
+  {
+    "title": "Aftertheweek",
+    "type": "local",
+    "source": "claftertheweek",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "repository": "https://github.com/shayderrr/newports",
+    "license": "Unverified upstream license",
+    "licenseSource": "https://github.com/shayderrr/newports"
+  },
+  {
+    "title": "Agariolite",
+    "type": "local",
+    "source": "clagariolite",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Ageofwar",
+    "type": "local",
+    "source": "clageofwar",
+    "category": "Real-Time Strategies",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Ageofwar 2",
+    "type": "local",
+    "source": "clageofwar2",
+    "category": "Real-Time Strategies",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Agesofconflict",
+    "type": "local",
+    "source": "clagesofconflict",
+    "category": "Real-Time Strategies",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "repository": "https://github.com/bubbls/UGS-Assets",
+    "license": "Unverified upstream license",
+    "licenseSource": "https://github.com/bubbls/UGS-Assets"
+  },
+  {
+    "title": "Agesofempire",
+    "type": "local",
+    "source": "clagesofempire",
+    "category": "Real-Time Strategies",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Ahoysurvival",
+    "type": "local",
+    "source": "clahoysurvival",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Ai",
+    "type": "local",
+    "source": "clai",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Airlinetycoonidle",
+    "type": "local",
+    "source": "clairlinetycoonidle",
+    "category": "Business and Tycoon",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "repository": "https://github.com/bubbls/UGS-Assets",
+    "license": "Unverified upstream license",
+    "licenseSource": "https://github.com/bubbls/UGS-Assets"
+  },
+  {
+    "title": "Akoopasrevenge",
+    "type": "local",
+    "source": "clakoopasrevenge",
+    "category": "Platformers",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Akoopasrevenge 2",
+    "type": "local",
+    "source": "clakoopasrevenge2",
+    "category": "Platformers",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Akumanorgaiden",
+    "type": "local",
+    "source": "clakumanorgaiden",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Aladdinsnes",
+    "type": "local",
+    "source": "claladdinsnes",
+    "category": "Platformers",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Alexkiddinmiracleworld",
+    "type": "local",
+    "source": "clalexkiddinmiracleworld",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Alien Hominid",
+    "type": "local",
+    "source": "alien-hominid",
+    "category": "Action",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Alienhominidgba",
+    "type": "local",
+    "source": "clalienhominidgba",
+    "category": "Action",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Alienskyinvasion",
+    "type": "local",
+    "source": "clalienskyinvasion",
+    "category": "Action",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "repository": "https://github.com/bubbls/UGS-Assets",
+    "license": "Unverified upstream license",
+    "licenseSource": "https://github.com/bubbls/UGS-Assets"
+  },
+  {
+    "title": "Alientransporter",
+    "type": "local",
+    "source": "clalientransporter",
+    "category": "Action",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Alienvspredator",
+    "type": "local",
+    "source": "clalienvspredator",
+    "category": "Action",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Allbossesin 1",
+    "type": "local",
+    "source": "clallbossesin1",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Allocation",
+    "type": "local",
+    "source": "clallocation",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Amaze",
+    "type": "local",
+    "source": "maze",
+    "category": "Puzzle",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "wide",
+    "repository": "https://github.com/bubbls/youtube-playables",
+    "license": "Unverified upstream license",
+    "licenseSource": "https://github.com/bubbls/youtube-playables"
+  },
+  {
+    "title": "Ambulencearush",
+    "type": "local",
+    "source": "clambulencearush",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Amidstthesky",
+    "type": "local",
+    "source": "clamidstthesky",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "repository": "https://github.com/bubbls/UGS-Assets",
+    "license": "Unverified upstream license",
+    "licenseSource": "https://github.com/bubbls/UGS-Assets"
+  },
+  {
+    "title": "Amigopancho",
+    "type": "local",
+    "source": "clamigopancho",
+    "category": "Adventure",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Amigopancho 2",
+    "type": "local",
+    "source": "clamigopancho2",
+    "category": "Adventure",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Amigopancho 3",
+    "type": "local",
+    "source": "clamigopancho3",
+    "category": "Adventure",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Amigopancho 4",
+    "type": "local",
+    "source": "clamigopancho4",
+    "category": "Adventure",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Amigopancho 5",
+    "type": "local",
+    "source": "clamigopancho5",
+    "category": "Adventure",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Amigopancho 6",
+    "type": "local",
+    "source": "clamigopancho6",
+    "category": "Adventure",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Amigopancho 7",
+    "type": "local",
+    "source": "clamigopancho7",
+    "category": "Adventure",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Among Us",
+    "type": "local",
+    "source": "among-us",
+    "category": "Multiplayer",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Amorphous",
+    "type": "local",
+    "source": "clamorphous",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Ancientsins",
+    "type": "local",
+    "source": "clancientsins",
+    "category": "Real-Time Strategies",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "Anemonesfall",
+    "type": "local",
+    "source": "clanemonesfall",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "repository": "https://github.com/shayderrr/funkinmods",
+    "license": "Unverified upstream license",
+    "licenseSource": "https://github.com/shayderrr/funkinmods"
+  },
+  {
+    "title": "Angry Birdsspace",
+    "type": "local",
+    "source": "clangry-birdsspace",
+    "category": "Arcade",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Unverified upstream license"
+  },
+  {
+    "title": "2048 Online",
+    "type": "online",
+    "source": "https://cdn.jsdelivr.net/gh/ovolve/2048-AI@master/index.html",
+    "fallback": "2048",
+    "category": "Puzzle",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "MIT",
+    "licenseSource": "https://github.com/ovolve/2048-AI/blob/master/LICENSE"
+  },
+  {
+    "title": "10 Minutes Till Dawn Online",
+    "type": "online",
+    "source": "https://cdn.jsdelivr.net/gh/bubbls/UGS-Assets@main/10minutestilldawn/index.html",
+    "fallback": "10-minutes-till-dawn",
+    "category": "Roguelikes",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Not declared in the upstream repository",
+    "licenseSource": "https://github.com/bubbls/UGS-Assets"
+  },
+  {
+    "title": "8 Ball Classic Online",
+    "type": "online",
+    "source": "https://cdn.jsdelivr.net/gh/bubbls/youtube-playables@main/8-ball-classic/index.html",
+    "fallback": "8-ball-classic",
+    "category": "Sport",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "Not declared in the upstream repository",
+    "licenseSource": "https://github.com/bubbls/youtube-playables"
+  },
+  {
+    "title": "2048 on Poki",
+    "type": "online",
+    "source": "https://poki.com/en/g/2048",
+    "fallback": "2048",
+    "category": "Puzzle",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "wide",
+    "license": "Proprietary third-party game; hosted by Poki",
+    "licenseSource": "https://poki.com/en/g/2048"
+  },
+  {
+    "title": "Mindustry",
+    "type": "online",
+    "source": "https://mindustrygame.github.io/",
+    "repository": "https://github.com/Anuken/Mindustry",
+    "fallback": "clageofwar",
+    "category": "Tower Defense",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "featured",
+    "license": "GNU GPL v3.0",
+    "licenseSource": "https://github.com/Anuken/Mindustry/blob/master/LICENSE"
+  },
+  {
+    "title": "Ancient Beast",
+    "type": "online",
+    "source": "https://ancientbeast.com/",
+    "repository": "https://github.com/FreezingMoon/AncientBeast",
+    "fallback": "clagesofconflict",
+    "category": "Turn-Based Strategies",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "wide",
+    "license": "GNU AGPL v3.0",
+    "licenseSource": "https://github.com/FreezingMoon/AncientBeast/blob/master/LICENSE"
+  },
+  {
+    "title": "IsoCity",
+    "type": "online",
+    "source": "https://iso-city.com/",
+    "repository": "https://github.com/amilich/isometric-city",
+    "fallback": "cladventurecapitalist",
+    "category": "City-Building",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "wide",
+    "license": "MIT",
+    "licenseSource": "https://github.com/amilich/isometric-city/blob/main/LICENSE"
+  },
+  {
+    "title": "Hnefatafl",
+    "type": "online",
+    "source": "https://hnefatafl.falch.dev/",
+    "repository": "https://github.com/LFalch/hnefatafl",
+    "fallback": "2048",
+    "category": "Turn-Based Strategies",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "normal",
+    "license": "No GitHub license declared",
+    "licenseSource": "https://github.com/LFalch/hnefatafl"
+  },
+  {
+    "title": "OpenPanzer",
+    "type": "online",
+    "source": "https://panzermarshal.com/",
+    "repository": "https://github.com/nicupavel/openpanzer",
+    "fallback": "clagesofempire",
+    "category": "Turn-Based Strategies",
+    "thumb": "assets/icons/game-cover.svg",
+    "size": "wide",
+    "license": "GNU GPL v2.0 or later",
+    "licenseSource": "https://github.com/nicupavel/openpanzer/blob/master/LICENSE"
+  }
+]

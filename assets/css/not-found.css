@@ -1,0 +1,8 @@
+/* Not-found runner styles */
+*{box-sizing:border-box}body{display:grid;min-height:100vh;margin:0;place-items:center;background:#0b0e14;color:#f7f9fc;font:15px/1.5 system-ui,sans-serif}
+    main{width:min(620px,calc(100% - 32px));padding:30px;border:1px solid #252d3b;border-radius:20px;background:#111620;text-align:center}
+    h1{margin:0;font-size:clamp(28px,6vw,42px)}p{color:#929bac}.accent{color:#00f5d4}
+    canvas{display:block;width:100%;height:auto;margin:22px 0;border:1px solid #303a4b;border-radius:12px;background:#090d14}
+    button,a{display:inline-flex;min-height:42px;align-items:center;justify-content:center;margin:4px;padding:0 14px;border:0;border-radius:10px;background:#00f5d4;color:#051411;font:inherit;font-weight:850;text-decoration:none;cursor:pointer}
+    a{border:1px solid #303a4b;background:#171d28;color:#fff}
+    .hint{font-size:12px}

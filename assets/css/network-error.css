@@ -1,0 +1,6 @@
+/* Offline and network recovery styles */
+.error-card{width:min(560px,calc(100% - 32px));margin:12vh auto;padding:30px;border:1px solid var(--page-line);border-radius:20px;background:var(--page-surface);text-align:center}
+    .error-mark{display:grid;width:54px;height:54px;margin:0 auto 15px;place-items:center;border:1px solid rgba(255,191,102,.3);border-radius:17px;background:rgba(255,191,102,.1);color:#ffc878;font-size:26px;font-weight:900}
+    .error-card h1{margin:0;font-size:clamp(25px,6vw,34px)}.error-card p{color:var(--page-muted)}
+    .error-card a,.error-card button{display:inline-flex;min-height:42px;align-items:center;justify-content:center;margin:5px;padding:0 14px;border:1px solid var(--page-line);border-radius:10px;background:#171d28;color:#fff;font:inherit;font-weight:800;text-decoration:none;cursor:pointer}
+    .error-card .primary{border-color:transparent;background:var(--page-accent);color:#051411}

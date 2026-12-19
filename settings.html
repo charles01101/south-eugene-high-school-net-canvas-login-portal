@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0e14">
+  <title>Settings & Licenses — Playground</title>
+  <link rel="icon" href="assets/icons/site.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/network.css">
+</head>
+<body>
+  <div class="site-wrap">
+    <header class="site-header">
+      <a class="site-brand" href="index.html">
+        <span class="site-brand-mark"><svg viewBox="0 0 24 24"><path d="M7 4.8v14.4L19 12 7 4.8Z"/></svg></span>
+        <span>Playground</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Games</a>
+        <a href="search.html">Search</a>
+        <a href="favorites.html">Favorites</a>
+        <a href="settings.html" aria-current="page">Settings</a>
+      </nav>
+    </header>
+    <main class="site-main">
+      <header class="page-heading">
+        <div class="page-eyebrow">Your browser, your settings</div>
+        <h1>Settings & game licenses.</h1>
+        <p>Manage your local preferences and review the license information available for every catalog entry.</p>
+      </header>
+      <div class="settings-layout">
+        <div class="settings-stack">
+          <section class="panel debug-panel" id="debug">
+            <details>
+              <summary>Debug & connection tools</summary>
+              <p class="help-text">Diagnostics stay in this browser tab and are never uploaded. They contain recent client-side errors and page names.</p>
+              <div class="backup-actions">
+                <button class="action-button" id="runConnectionCheck" type="button">Test connection</button>
+                <button class="action-button" id="captureConsole" type="button" aria-pressed="false">Capture console</button>
+                <button class="action-button" id="copyDebugLog" type="button">Copy diagnostics</button>
+                <button class="action-button" id="clearDebugLog" type="button">Clear diagnostics</button>
+              </div>
+              <p class="help-text" id="connectionCheckStatus" role="status">Connection check has not run.</p>
+              <p class="help-text" id="performanceMetrics">FPS: — · Memory: unavailable · Catalog latency: —</p>
+              <div class="save-inspector">
+                <h3 class="subheading">Portal save inspector</h3>
+                <p class="help-text">Edits are limited to this site's localStorage keys. Game-owned IndexedDB databases are isolated and cannot be inspected here.</p>
+                <div class="save-inspector-controls">
+                  <select id="saveKey" aria-label="Portal save key"></select>
+                  <button class="action-button" id="saveInspectorRefresh" type="button">Refresh</button>
+                </div>
+                <textarea class="save-code" id="saveValue" rows="4" aria-label="Selected save JSON"></textarea>
+                <button class="action-button" id="saveInspectorWrite" type="button">Save JSON</button>
+                <button class="action-button" id="saveInspectorDelete" type="button">Delete selected key</button>
+              </div>
+              <pre class="debug-output" id="debugOutput" aria-live="polite"></pre>
+            </details>
+          </section>
+          <section class="panel">
+            <div class="settings-section-head">
+              <div><h2>Audio & captions</h2><p class="help-text">Saved volume preferences. Embedded games may need their own audio controls.</p></div>
+              <button class="action-button" id="muteAll" type="button" aria-pressed="false">Mute portal</button>
+            </div>
+            <div class="settings-controls">
+              <label class="range-setting">Master <input data-setting="masterVolume" type="range" min="0" max="100"><output></output></label>
+              <label class="range-setting">Music <input data-setting="musicVolume" type="range" min="0" max="100"><output></output></label>
+              <label class="range-setting">Sound effects <input data-setting="sfxVolume" type="range" min="0" max="100"><output></output></label>
+              <label class="range-setting">Voice / dialogue <input data-setting="voiceVolume" type="range" min="0" max="100"><output></output></label>
+            </div>
+            <div class="settings-controls two-column">
+              <label class="setting-toggle"><input data-setting="subtitles" type="checkbox"> Subtitles / captions</label>
+              <label class="setting-toggle"><input data-setting="subtitleBackground" type="checkbox"> Dark subtitle background</label>
+              <label class="setting-toggle"><input data-setting="visualCues" type="checkbox"> Visual audio / damage cues</label>
+              <label class="setting-field">Caption size <select data-setting="subtitleSize"><option value="small">Small</option><option value="medium">Medium</option><option value="large">Large</option></select></label>
+            </div>
+          </section>
+          <section class="panel">
+            <h2>Controls & gameplay</h2>
+            <div class="settings-controls two-column">
+              <label class="range-setting">Mouse sensitivity <input data-setting="mouseSensitivity" type="range" min="1" max="100"><output></output></label>
+              <label class="range-setting">Stick sensitivity <input data-setting="stickSensitivity" type="range" min="1" max="100"><output></output></label>
+              <label class="setting-toggle"><input data-setting="invertY" type="checkbox"> Invert Y-axis</label>
+              <label class="setting-toggle"><input data-setting="reduceMotion" type="checkbox"> Reduce motion / camera shake</label>
+              <label class="setting-field">Difficulty <select data-setting="difficulty"><option value="easy">Easy</option><option value="normal">Normal</option><option value="hard">Hard</option></select></label>
+              <label class="setting-field">Sprint <select data-setting="sprintMode"><option value="hold">Hold</option><option value="toggle">Toggle</option></select></label>
+              <label class="setting-field">Aim <select data-setting="aimMode"><option value="hold">Hold</option><option value="toggle">Toggle</option></select></label>
+              <label class="setting-field">Crouch <select data-setting="crouchMode"><option value="hold">Hold</option><option value="toggle">Toggle</option></select></label>
+              <label class="setting-field">Controller layout <select data-setting="controllerLayout"><option value="standard">Standard</option><option value="southpaw">Southpaw</option><option value="custom">Custom preference</option></select></label>
+              <label class="setting-field">Mouse buttons <select data-setting="mouseButtonLayout"><option value="standard">Standard</option><option value="swapped">Swap primary / secondary</option></select></label>
+              <label class="setting-toggle"><input data-setting="autoAim" type="checkbox"> Auto-aim assist</label>
+              <label class="setting-toggle"><input data-setting="simplifiedQte" type="checkbox"> Simplified quick-time events</label>
+              <label class="setting-toggle"><input data-setting="puzzleSkips" type="checkbox"> Allow puzzle skips</label>
+            </div>
+            <h3 class="subheading">Portal keyboard shortcuts</h3>
+            <p class="help-text">These shortcuts apply to the portal, not controls inside a game.</p>
+            <div class="keybind-list">
+              <label>Mute portal <button type="button" class="keybind" data-bind="mute">M</button></label>
+              <label>Theater mode <button type="button" class="keybind" data-bind="theater">T</button></label>
+            </div>
+          </section>
+          <section class="panel">
+            <h2>Graphics & accessibility</h2>
+            <div class="settings-controls two-column">
+              <label class="setting-field">Display mode <select data-setting="windowMode"><option value="windowed">Windowed</option><option value="borderless">Borderless windowed</option><option value="fullscreen">Fullscreen</option></select></label>
+              <label class="setting-field">Resolution <select data-setting="resolution"><option value="auto">Automatic</option><option value="720">1280 × 720</option><option value="1080">1920 × 1080</option><option value="1440">2560 × 1440</option></select></label>
+              <label class="setting-toggle"><input data-setting="vSync" type="checkbox"> V-Sync preference</label>
+              <label class="setting-field">Frame limit <select data-setting="frameLimit"><option value="30">30 FPS</option><option value="60">60 FPS</option><option value="120">120 FPS</option><option value="unlimited">Unlimited</option></select></label>
+              <label class="setting-field">Quality preset <select data-setting="quality"><option value="low">Low</option><option value="medium">Medium</option><option value="high">High</option></select></label>
+              <label class="setting-field">Shadow quality <select data-setting="shadowQuality"><option value="low">Low</option><option value="medium">Medium</option><option value="high">High</option></select></label>
+              <label class="setting-field">Texture quality <select data-setting="textureQuality"><option value="low">Low</option><option value="medium">Medium</option><option value="high">High</option></select></label>
+              <label class="setting-field">Effects quality <select data-setting="effectsQuality"><option value="low">Low</option><option value="medium">Medium</option><option value="high">High</option></select></label>
+              <label class="range-setting">Field of view <input data-setting="fov" type="range" min="60" max="120"><output></output></label>
+              <label class="setting-field">Color palette <select data-setting="colorMode"><option value="default">Default</option><option value="deuteranopia">Deuteranopia</option><option value="protanopia">Protanopia</option><option value="tritanopia">Tritanopia</option><option value="high-contrast">High contrast</option></select></label>
+              <label class="range-setting">HUD scale <input data-setting="hudScale" type="range" min="75" max="150"><output></output></label>
+              <label class="setting-toggle"><input data-setting="hideHud" type="checkbox"> Hide portal HUD</label>
+              <label class="setting-toggle"><input data-setting="idlePrompt" type="checkbox"> Show idle prompt</label>
+              <label class="setting-field">Theme <select data-setting="theme"><option value="dark">Dark</option><option value="oled">OLED black</option><option value="light">Light</option></select></label>
+              <label class="setting-field">Accent color <select data-setting="accentColor"><option value="mint">Mint</option><option value="blue">Blue</option><option value="violet">Violet</option><option value="amber">Amber</option></select></label>
+              <label class="setting-toggle"><input data-setting="lightweightMode" type="checkbox"> Low-detail / reduce effects</label>
+              <label class="setting-toggle"><input data-setting="showFps" type="checkbox"> Show FPS overlay in player</label>
+              <label class="setting-toggle"><input data-setting="scrollLock" type="checkbox"> Lock page scroll while playing</label>
+              <label class="setting-toggle"><input data-setting="muteOnLaunch" type="checkbox"> Start games muted</label>
+              <label class="setting-toggle"><input data-setting="historyEnabled" type="checkbox"> Keep recently played history</label>
+              <label class="setting-field">Library layout <select data-setting="compactGrid"><option value="false">Cozy cards</option><option value="true">Compact grid</option></select></label>
+              <label class="setting-field">Panic key <select data-setting="panicKey"><option value="Escape">Escape (hide page)</option><option value="Backspace">Backspace (hide page)</option><option value="off">Off</option></select></label>
+            </div>
+            <p class="help-text">These are saved portal preferences. Embedded games control their own remapping, subtitles, rendering, resolution, V-Sync, and performance settings; this page cannot force changes inside a game.</p>
+            <button class="action-button" id="resetSettings" type="button" style="margin-top:12px">Reset preferences</button>
+            <button class="action-button" id="clearHistory" type="button" style="margin-top:12px">Clear recently played</button>
+          </section>
+          <section class="panel">
+            <h2>Local save backup</h2>
+            <p class="help-text">Export or restore your guest name, favorites, recent games, and portal settings. Game progress is only included when a game stores it in the portal.</p>
+            <div class="backup-actions">
+              <button class="action-button" id="exportSave" type="button">Export save code</button>
+              <label class="action-button file-button">Import save code<input id="importSaveFile" type="file" accept="application/json,.json" hidden></label>
+            </div>
+            <textarea id="saveCode" class="save-code" rows="4" placeholder="Exported save code appears here; paste a code here to import it."></textarea>
+            <button class="action-button" id="importSaveCode" type="button">Import pasted code</button>
+            <p class="help-text" id="settingsMessage" aria-live="polite"></p>
+          </section>
+          <section class="panel">
+            <h2>Guest profile</h2>
+            <form class="profile-row" id="profileForm">
+              <input id="profileName" type="text" maxlength="32" autocomplete="nickname" aria-label="Display name">
+              <button class="action-button primary" type="submit">Save name</button>
+            </form>
+            <p class="help-text" id="profileMessage" aria-live="polite">This is a local display name, not an account. No password or sign-up is needed.</p>
+          </section>
+          <section class="panel">
+            <h2>Saved on this device</h2>
+            <div class="saved-counts">
+              <div class="saved-count"><strong id="favoritesCount">0</strong><span>Favorites</span></div>
+              <div class="saved-count"><strong id="recentCount">0</strong><span>Recently played</span></div>
+            </div>
+            <p class="help-text">Favorites, recent games, and your display name stay in this browser and do not sync across devices.</p>
+            <button class="action-button" id="clearSavedData" type="button" style="margin-top:12px">Clear saved data</button>
+          </section>
+          <p class="notice">Some entries are third-party game wrappers. “Unverified upstream license” means this portal could not confirm the original game or asset license; check the linked source before redistributing.</p>
+        </div>
+        <section class="panel">
+          <div class="license-head">
+            <h2>Game license directory</h2>
+            <input class="license-search" id="licenseSearch" type="search" placeholder="Filter games or licenses" aria-label="Filter game licenses">
+          </div>
+          <p class="result-meta" id="licenseCount">Loading licenses…</p>
+          <div class="license-grid" id="licenseList" aria-live="polite"></div>
+        </section>
+      </div>
+    </main>
+  </div>
+  <script src="assets/js/storage.js?v=5"></script>
+  <script src="assets/js/diagnostics.js?v=1"></script>
+  <script src="assets/js/network-ui.js?v=2"></script>
+  <script src="assets/js/preferences.js?v=4"></script>
+  <script src="assets/js/portal-hooks.js?v=2"></script>
+  <script src="assets/js/settings.js?v=6"></script>
+</body>
+</html>

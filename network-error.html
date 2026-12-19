@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0e14">
+  <title>Network error — Playground</title>
+  <link rel="icon" href="assets/icons/site.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/network.css">
+  <link rel="stylesheet" href="assets/css/network-error.css?v=1">
+</head>
+<body>
+  <main class="error-card">
+    <span class="error-mark" aria-hidden="true">!</span>
+    <h1>Sorry, network error.</h1>
+    <p id="connectionStatus">The game library couldn't be reached. Check your connection or try again.</p>
+    <button class="primary" id="retry" type="button">Try again</button>
+    <a href="index.html">Back to games</a>
+    <p><a href="settings.html#debug">Open debug tools</a></p>
+  </main>
+  <script src="assets/js/diagnostics.js?v=1"></script>
+  <script src="assets/js/network-error.js?v=1"></script>
+</body>
+</html>
